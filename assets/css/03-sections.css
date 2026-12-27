@@ -104,7 +104,7 @@ section{position:relative;scroll-margin-top:8px}
   backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;gap:5px}
 .ba__grip i{width:1px;height:16px;background:#fff;display:block;opacity:.85}
 .ba__tag{position:absolute;bottom:14px;z-index:3;max-width:calc(50% - 46px);font-family:var(--font-d);font-weight:800;font-size:12px;
-  padding:6px 12px;border-radius:100px;background:rgba(8,8,8,.55);border:1px solid var(--line);backdrop-filter:blur(6px)}
+  padding:6px 12px;border-radius:100px;background:rgba(8,8,8,.62);border:1px solid var(--line);backdrop-filter:blur(6px);color:#fff}
 .ba__tag--b{right:16px}
 .ba__tag--a{left:16px;background:var(--red);border-color:var(--red);color:#fff}
 .ba__note{margin-top:12px;font-size:var(--small);color:var(--grey)}
