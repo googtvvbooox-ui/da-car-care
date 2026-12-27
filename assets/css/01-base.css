@@ -248,3 +248,15 @@ body.menu-open .wa{opacity:0;pointer-events:none}
   .foot{padding-bottom:92px}
   .menu__tools{bottom:74px}
 }
+
+/* ============ light theme - secondary text darkened for AA ============ */
+html[data-theme="light"]{--grey:#4a4a4a}
+html[data-theme="light"] .manifesto__text .w{color:rgba(16,16,18,.76)}
+html[data-theme="light"] .teaser__inner p,
+html[data-theme="light"] .space__text>p,
+html[data-theme="light"] .contact__main p{color:rgba(16,16,18,.82)}
+html[data-theme="light"] .perks li{color:rgba(16,16,18,.88)}
+html[data-theme="light"] .contact__maplink,
+html[data-theme="light"] .foot .foot__legal a{color:rgba(16,16,18,.9)}
+html[data-theme="light"] .ph{color:rgba(16,16,18,.8);border-color:rgba(16,16,18,.32)}
+html[data-theme="light"] .is-todo{opacity:.82}
