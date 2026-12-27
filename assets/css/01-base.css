@@ -28,7 +28,7 @@
 }
 
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+html{scroll-padding-top:96px;-webkit-text-size-adjust:100%}
 html{scroll-behavior:smooth;overflow-x:clip}
 body{
   margin:0;background:var(--ink);color:var(--paper);
