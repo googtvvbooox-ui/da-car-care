@@ -1,7 +1,7 @@
 /* ============ hex grid + motion ============ */
 .hero__hex svg,.teaser__hex svg{width:100%;height:100%;display:block}
-.hex-cell{fill:none;stroke:rgba(255,255,255,.14);stroke-width:.9;transition:stroke .5s ease,opacity .5s ease,filter .6s ease}
-.hex-cell.on{stroke:rgba(255,255,255,.95);filter:drop-shadow(0 0 6px rgba(255,255,255,.45))}
+.hex-cell{fill:none;stroke:rgba(var(--text-rgb),.14);stroke-width:.9;transition:stroke .5s ease,opacity .5s ease,filter .6s ease}
+.hex-cell.on{stroke:rgba(var(--text-rgb),.95);filter:drop-shadow(0 0 6px rgba(var(--text-rgb),.45))}
 .hex-cell.red.on{stroke:var(--red-2);filter:drop-shadow(0 0 8px rgba(255,43,51,.55))}
 
 /* parallax + tilt */
@@ -9,7 +9,7 @@
 .hero__media img{transition:filter .8s ease}
 
 /* smooth in-page anchors offset for fixed nav */
-[id]{scroll-margin-top:76px}
+[id]{scroll-margin-top:0}
 
 /* reduced motion */
 @media (prefers-reduced-motion: reduce){
