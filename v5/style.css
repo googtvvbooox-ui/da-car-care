@@ -46,10 +46,10 @@ ul,ol,dl{margin:0;padding:0;list-style:none}
 @media(min-width:940px){.bar__nav{display:flex}.burger{display:none}.bar__cta{margin-inline-start:0}}
 
 /* marquee */
-.marquee{overflow:hidden;border-bottom:2px solid var(--ink)}
+.marquee{overflow:hidden;border-bottom:2px solid var(--ink);-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
 .marquee--red{background:var(--red);color:#fff;border-bottom:2px solid var(--red)}
 .marquee--dark{background:var(--ink2);color:var(--paper);border-block:2px solid var(--red)}
-.marquee__in{display:flex;align-items:center;gap:22px;white-space:nowrap;padding:9px 0;width:max-content;
+.marquee__in{display:flex;align-items:center;gap:22px;padding-inline:18px;white-space:nowrap;padding:9px 0;width:max-content;
   animation:slide 34s linear infinite;font-family:var(--d);font-weight:900;font-size:13px;letter-spacing:.02em}
 .marquee__in--rev{animation-direction:reverse}
 .marquee__in i{color:currentColor;opacity:1;font-style:normal;font-size:11px}
@@ -62,8 +62,7 @@ ul,ol,dl{margin:0;padding:0;list-style:none}
 .hero__left{position:relative;z-index:2}
 .tag{font-family:ui-monospace,monospace;font-size:10.5px;letter-spacing:.18em;color:var(--grey);margin-bottom:14px;text-transform:uppercase}
 .hero h1{font-size:clamp(44px,13.4vw,150px);line-height:.86;letter-spacing:-.03em}
-.hero h1 .out{color:var(--paper);position:relative}
-.hero h1 .out::after{content:"";position:absolute;inset-inline:0;bottom:.14em;height:.07em;background:var(--red2)}
+.hero h1 .out{color:var(--paper)}
 .hero__acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(18px,3vw,32px)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;background:var(--red);color:#fff;
   font-family:var(--d);font-weight:900;font-size:15px;border:2px solid var(--red);transition:transform .25s var(--ease),background .25s,color .25s}

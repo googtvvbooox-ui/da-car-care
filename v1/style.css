@@ -217,3 +217,6 @@ section{padding-block:var(--sec)}
   font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.12em;color:var(--grey);direction:ltr}
 .drawer__foot a{color:#f4f4f2;border-bottom:1px solid rgba(244,244,242,.3)}
 body.is-locked{overflow:hidden}
+
+/* hero clearance: floating whatsapp must not cover the bottom bar */
+@media(max-width:720px){.hero{padding-bottom:clamp(80px,12vw,110px)}}
