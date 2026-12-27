@@ -10,7 +10,7 @@
     radial-gradient(120% 90% at 76% 16%,rgba(214,25,32,.26),transparent 56%),
     linear-gradient(to top,rgba(8,8,8,.97) 3%,rgba(8,8,8,.42) 40%,rgba(8,8,8,.58) 74%,rgba(8,8,8,.78) 100%),
     linear-gradient(to left,rgba(8,8,8,.94) 0%,rgba(8,8,8,.64) 32%,rgba(8,8,8,.14) 62%,transparent 78%)}
-.hero__hex{position:absolute;inset:0;opacity:.4;pointer-events:none;overflow:hidden}
+.hero__hex{position:absolute;inset:0;opacity:.26;pointer-events:none;overflow:hidden;-webkit-mask-image:linear-gradient(to right,#000 0%,#000 38%,rgba(0,0,0,.25) 78%,transparent 100%);mask-image:linear-gradient(to right,#000 0%,#000 38%,rgba(0,0,0,.25) 78%,transparent 100%)}
 .hero__laser{position:absolute;left:-30%;top:26%;width:60%;height:1px;
   background:linear-gradient(90deg,transparent,var(--red-2),transparent);
   filter:blur(.4px);opacity:.85;transform:rotate(-8deg);animation:laser 7s var(--ease) infinite}
