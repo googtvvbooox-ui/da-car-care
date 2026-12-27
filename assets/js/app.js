@@ -145,7 +145,9 @@
     if (mwords.length) {
       var rect = mtext.getBoundingClientRect();
       var vh = window.innerHeight;
-      var p = (vh * 0.82 - rect.top) / (rect.height + vh * 0.25);
+      /* read line at 78% of the viewport: the whole paragraph is lit before it leaves */
+      var line = vh * 0.78;
+      var p = (line - rect.top) / Math.max(1, rect.height);
       p = Math.max(0, Math.min(1, p));
       var on = Math.round(p * mwords.length);
       mwords.forEach(function (w, i) {
