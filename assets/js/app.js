@@ -285,30 +285,33 @@
   });
   /* ---------- theme ---------- */
   var root = document.documentElement;
-  var tbtn = $('#themeToggle');
+  var tbtns = $$('[data-theme-toggle]');
   var tmeta = document.querySelector('meta[name="theme-color"]');
   function setTheme(t) {
     root.setAttribute('data-theme', t);
     if (tmeta) tmeta.setAttribute('content', t === 'light' ? '#f5f4f1' : '#0a0a0a');
-    if (tbtn) {
-      tbtn.setAttribute('aria-pressed', t === 'light' ? 'true' : 'false');
-      tbtn.setAttribute('aria-label', t === 'light' ? T('التبديل إلى الوضع الداكن', 'Switch to dark mode') : T('التبديل إلى الوضع الفاتح', 'Switch to light mode'));
-    }
+    tbtns.forEach(function (b) {
+      b.setAttribute('aria-pressed', t === 'light' ? 'true' : 'false');
+      b.setAttribute('aria-label', t === 'light' ? T('التبديل إلى الوضع الداكن', 'Switch to dark mode') : T('التبديل إلى الوضع الفاتح', 'Switch to light mode'));
+    });
   }
-  if (tbtn) {
+  if (tbtns.length) {
     setTheme(root.getAttribute('data-theme') || 'dark');
-    tbtn.addEventListener('click', function () {
-      var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-      setTheme(next);
-      try { localStorage.setItem('da-theme', next); } catch (e) {}
+    tbtns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+        setTheme(next);
+        try { localStorage.setItem('da-theme', next); } catch (e) {}
+      });
     });
   }
 
   /* ---------- language switch keeps the current section ---------- */
-  var lsw = $('#langSwitch');
-  if (lsw) {
-    var base = lsw.getAttribute('data-base');
-    var syncLang = function () { lsw.setAttribute('href', base + (location.hash || '')); };
+  var lsws = $$('[data-lang]');
+  if (lsws.length) {
+    var syncLang = function () {
+      lsws.forEach(function (a) { a.setAttribute('href', a.getAttribute('data-base') + (location.hash || '')); });
+    };
     syncLang();
     window.addEventListener('hashchange', syncLang);
   }

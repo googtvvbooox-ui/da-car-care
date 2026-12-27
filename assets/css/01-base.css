@@ -231,3 +231,20 @@ body.menu-open .wa{opacity:0;pointer-events:none}
 .hero .btn--ghost{color:#fff;border-color:rgba(255,255,255,.34)}
 .hero .btn--ghost:hover{color:var(--ink);border-color:transparent}
 [dir="ltr"] .wordmark{align-items:flex-end}
+
+/* header tools: icons on desktop, inside the drawer on phones */
+.nav__tools{display:none;align-items:center;gap:10px;flex:0 0 auto}
+@media(min-width:900px){ .nav__tools{display:flex} }
+.menu__tools{position:absolute;inset-inline:var(--pad);bottom:62px;display:flex;align-items:center;gap:10px}
+@media(min-width:900px){ .menu__tools{display:none} }
+.menu__tools .lang,.menu__tools .theme-toggle{color:var(--paper);border-color:var(--line)}
+
+/* hero overlay content stays light in both themes */
+.hero__foot .mono{color:rgba(255,255,255,.72)}
+.hero__foot{border-top-color:rgba(255,255,255,.16)}
+
+/* keep the floating whatsapp clear of the last lines */
+@media(max-width:720px){
+  .foot{padding-bottom:92px}
+  .menu__tools{bottom:74px}
+}
