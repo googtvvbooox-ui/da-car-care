@@ -214,7 +214,7 @@
       if (prevImg.getAttribute('src') !== row.dataset.img) prevImg.src = row.dataset.img;
       var parent = prev.offsetParent || slist;
       var pr = parent.getBoundingClientRect();
-      prev.style.left = (e.clientX - pr.left) + 'px';
+      prev.style.left = Math.max(24, Math.min(90, pr.width * 0.06)) + 'px';
       prev.style.top = (e.clientY - pr.top) + 'px';
       prev.classList.add('on');
     });
