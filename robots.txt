@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://driveautocar.org/sitemap.xml
